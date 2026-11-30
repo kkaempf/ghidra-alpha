@@ -1,13 +1,14 @@
-# Alpha processor description for Ghidra
+# Alpha processor extension for Ghidra
 
-This implements the Digital (DEC) Alpha family of processors for [Ghidra](https://ghidra-sre.org)
+This extension supports the Digital (DEC) Alpha family of processors for [Ghidra](https://ghidra-sre.org)
 
 ## Requirements
 
 - Ghidra
 - Knowledge on how to use Ghidra
 
-## How to install
+## Installation
+
 1. Download a [prebuilt ghidra-alpha release](https://github.com/kkaempf/ghidra-alpha/releases), or build it yourself.
 1. Start Ghidra
 1. File -> Install Extensions
@@ -15,24 +16,8 @@ This implements the Digital (DEC) Alpha family of processors for [Ghidra](https:
 1. Choose the built or downloaded ghidra-alpha zip file
 1. Restart Ghidra when prompted to load the extension properly
 
-## Alternative installation
-
-You can add `ghidra-alpha` directly to your Ghidra installation. Find the
-`Ghidra/Processors` directory and create a symlink from there to your
-`git` checkout.
-
-### Example
-
-Assuming that Ghidra is installed below `/usr/lib64/ghidra`, run the
-following:
-
-~~~
-git clone https://github.com/kkaempf/ghidra-alpha.git
-sudo ln -s `pwd`/ghidra-alpha /usr/lib64/ghidra/Ghidra/Processors/Alpha
-~~~
-
-Then start Ghidra. You now have three Alpha processors (21064, 21164,
-21264) and three operating systems (DEC Unix, OpenVMS, Windows NT) to choose from.
+Then start Ghidra. You now have three Alpha processors (21064, 21164, 21264)
+and three operating systems (DEC Unix, OpenVMS, Windows NT) to choose from.
 
 ## How to build
 
@@ -62,8 +47,6 @@ or
 ```
 
 You can then find a built extension .zip in the `dist` directory.
-
-
 
 ## License
 
