@@ -48,6 +48,18 @@ or
 
 You can then find a built extension .zip in the `dist` directory.
 
+# Testing
+
+`make test` checks disassembly with sleigh-lift.
+
+`make emutest` checks the byte-manipulation instructions in Ghidra's
+p-code emulator. It needs [pyghidra](https://pypi.org/project/pyghidra/)
+and a Ghidra install with this module linked in as above:
+
+~~~
+make emutest GHIDRA_DIR=/usr/lib64/ghidra PYTHON=/path/to/venv/bin/python
+~~~
+
 ## License
 
 Licensed under the Apache License, Version 2.0.
