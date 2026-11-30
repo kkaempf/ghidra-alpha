@@ -48,7 +48,7 @@ or
 
 You can then find a built extension .zip in the `dist` directory.
 
-# Testing
+## Testing
 
 `make test` checks disassembly with sleigh-lift.
 
@@ -60,7 +60,7 @@ and a Ghidra install with this module linked in as above:
 make emutest GHIDRA_DIR=/usr/lib64/ghidra PYTHON=/path/to/venv/bin/python
 ~~~
 
-# Analyzer and loaders
+## Analyzer and loaders
 
 `make analyzer` builds `lib/Alpha.jar`, which Ghidra picks up from the
 module. It adds a gp-relative reference analyzer and two loaders.
@@ -89,6 +89,6 @@ at any base. The "Image base" option picks it (defaulting to 0x10000
 for shareable images and 0xffffffff80000000 for executive images), and
 the loader applies the image's relocations to match.
 
-# License
+## License
 
 Licensed under the Apache License, Version 2.0.
