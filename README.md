@@ -60,6 +60,15 @@ and a Ghidra install with this module linked in as above:
 make emutest GHIDRA_DIR=/usr/lib64/ghidra PYTHON=/path/to/venv/bin/python
 ~~~
 
-## License
+# Analyzer and loader
+
+`make analyzer` builds `lib/Alpha.jar`, which Ghidra picks up from the
+module. It adds a gp-relative reference analyzer and an "Alpha ECOFF
+(Tru64 UNIX)" loader for Tru64 (Digital UNIX, DEC OSF/1) executables
+and shared libraries. The loader reads symbols from the ECOFF symbol
+table, `.dynsym`, and `.pdata`, and names calls to imports through the
+GOT.
+
+# License
 
 Licensed under the Apache License, Version 2.0.
