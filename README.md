@@ -9,15 +9,15 @@ This extension supports the Digital Equipment Cooperation (DEC) Alpha family of 
 
 ## Installation
 
-1. Download a [prebuilt ghidra-alpha release](https://github.com/kkaempf/ghidra-alpha/releases), or build it yourself.
+1. Download a [prebuilt ghidra-alpha release](https://github.com/kkaempf/ghidra-alpha/releases) matching your version of Ghidra
+1. (optional) or build it yourself, see below
 1. Start Ghidra
-1. File -> Install Extensions
+1. Go to `File` -> `Install Extensions`
 1. Press the plus icon ("Add extension")
-1. Choose the built or downloaded ghidra-alpha zip file
-1. Restart Ghidra when prompted to load the extension properly
+1. Choose the downloaded (or built) ghidra-alpha zip file
+1. Restart Ghidra when prompted to activate the extension
 
-Then start Ghidra. You now have three Alpha processors (21064, 21164, 21264)
-and three operating systems (DEC Unix, OpenVMS, Windows NT) to choose from.
+You now have three Alpha processors (21064, 21164, 21264) and three operating systems (DEC Unix, OpenVMS, Windows NT) to choose from.
 
 ## How to build
 
@@ -32,8 +32,8 @@ In a new terminal window type
 
 ### Otherwise
 
-As a prerequisite, you need to have a Ghidra installation somewhere (an actual
-installation, not a copy of Ghidra source code!).
+As a prerequisite, you need to have a Ghidra installation somewhere
+(an actual installation, not a copy of Ghidra source code !).
 
 ```
 export GHIDRA_INSTALL_DIR=/path/to/ghidra
