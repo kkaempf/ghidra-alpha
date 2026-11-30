@@ -1,6 +1,6 @@
-# Alpha processor extension for Ghidra
+# DEC Alpha processor extension for Ghidra
 
-This extension supports the Digital (DEC) Alpha family of processors for [Ghidra](https://ghidra-sre.org)
+This extension supports the Digital Equipment Cooperation (DEC) Alpha family of processors for [Ghidra](https://ghidra-sre.org)
 
 ## Requirements
 
